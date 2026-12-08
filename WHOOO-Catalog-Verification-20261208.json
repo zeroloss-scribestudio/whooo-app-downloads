@@ -1,0 +1,62 @@
+{
+  "apk": "D:\\XUMPYARD!\\Dev.NOIZYNUT\\@AlphaQ-Stable-Handover\\build\\catalog-verification-20261208\\WHOOO-Catalog-Verification.apk",
+  "apk_sha256": "599d17ca36e8b83078329464de4dd4154789e4b51c1cae2b087e222fce264f2a",
+  "receipt": {
+    "format": "scribe.catalog-runtime.v2",
+    "catalog_count": 6,
+    "record_count": 1218,
+    "placement_count": 1900,
+    "relationship_count": 0,
+    "releases": [
+      {
+        "source_id": "2112d3a0-c764-41bc-ac42-a1d59d49fa0d",
+        "catalog_id": "CAT.WHOOO.BIGFIVE",
+        "release_id": "cfb0fe26deb40a202fb8ed5c06f1e41396a495c867fac12ce0cad72bacd30b3b",
+        "revision": 2
+      },
+      {
+        "source_id": "88b6b57d-57e0-447c-8bd5-ff38bbcb6c3b",
+        "catalog_id": "CAT.WHOOO.FICTIONAL",
+        "release_id": "75f06869481344e6521b4986b3e2eb3d56498ed1c119bfa69aebfe688d99a64f",
+        "revision": 1
+      },
+      {
+        "source_id": "acf2e22b-1899-48d5-9982-7169543ef23f",
+        "catalog_id": "CAT.WHOOO.HEXACO",
+        "release_id": "b401ead9bab8595e3c13ee8ea22612f2b4d65299185d44cb94351d0cf410bb91",
+        "revision": 2
+      },
+      {
+        "source_id": "cad509e2-36b7-4285-9d79-7205fe560a4b",
+        "catalog_id": "CAT.WHOOO.HUMAN.NATURE",
+        "release_id": "622bbc6dcf55664859785ad28893005ab590e21d9443f63ef6081eec547b4514",
+        "revision": 4
+      },
+      {
+        "source_id": "787e35c0-3ffb-4fc1-b06c-8ce2a257beba",
+        "catalog_id": "CAT.WHOOO.PEOPLE",
+        "release_id": "9fdab4847e23c88d57f057a0560c1341dcda1091a5096289892086c5c2529bf1",
+        "revision": 1
+      },
+      {
+        "source_id": "c1580e7e-88ca-469b-8439-a47395d2c47a",
+        "catalog_id": "CAT.WHOOO.MBTI",
+        "release_id": "543304b5fabf53a4148574c903f762989aa4936c3ab094bd086f00a608a116be",
+        "revision": 2
+      }
+    ],
+    "research_included": false,
+    "evidence_core": {
+      "core_id": "SCRIBE.EVIDENCE.CORE",
+      "core_version": "0.1.0",
+      "ects_policy_version": "0.9.0-H1",
+      "status": "pilot"
+    },
+    "sha256": "3d04317d2bacd58d97d006b740ac588528daf04cc7bddc546827ec65eac91ed1"
+  },
+  "embedded_asset_matches_generated_source": true,
+  "apk_crc_pass": true,
+  "saved_app_definition_unchanged": true,
+  "publish_state": "local verification only",
+  "phone_install_tested": false
+}
