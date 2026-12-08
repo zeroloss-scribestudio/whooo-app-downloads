@@ -18,8 +18,7 @@ jobs:
         run: |
           sha=$(sha256sum WHOOO-0.1.13-14.apk | awk '{print $1}')
           tag="${GITHUB_REF_NAME#v}"
-          version="${tag%-*}"
-          version_code="${tag##*-}"
+          IFS='-' read -r version version_code _suffix <<< "$tag"
           cat > latest.json <<EOF
           {"version":"${version}","version_code":${version_code},"apk_url":"https://github.com/zeroloss-scribestudio/whooo-app-downloads/releases/download/${GITHUB_REF_NAME}/WHOOO-0.1.13-14.apk","sha256":"${sha}","package_name":"com.scribestudio.noizynut.whooo"}
           EOF
