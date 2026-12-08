@@ -1,0 +1,29 @@
+name: Publish WHOOO release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare update feed
+        shell: bash
+        run: |
+          sha=$(sha256sum WHOOO-Catalog-Verification-20261208.apk | awk '{print $1}')
+          cat > latest.json <<EOF
+          {"version":"0.1.12","version_code":13,"apk_url":"https://github.com/zeroloss-scribestudio/whooo-app-downloads/releases/download/${GITHUB_REF_NAME}/WHOOO-Catalog-Verification-20261208.apk","sha256":"${sha}","package_name":"com.scribestudio.noizynut.whooo"}
+          EOF
+      - name: Create release and upload assets
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            WHOOO-Catalog-Verification-20261208.apk
+            latest.json
