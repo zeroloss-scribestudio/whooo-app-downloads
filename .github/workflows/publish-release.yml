@@ -17,8 +17,11 @@ jobs:
         shell: bash
         run: |
           sha=$(sha256sum WHOOO-0.1.13-14.apk | awk '{print $1}')
+          tag="${GITHUB_REF_NAME#v}"
+          version="${tag%-*}"
+          version_code="${tag##*-}"
           cat > latest.json <<EOF
-          {"version":"0.1.12","version_code":13,"apk_url":"https://github.com/zeroloss-scribestudio/whooo-app-downloads/releases/download/${GITHUB_REF_NAME}/WHOOO-0.1.13-14.apk","sha256":"${sha}","package_name":"com.scribestudio.noizynut.whooo"}
+          {"version":"${version}","version_code":${version_code},"apk_url":"https://github.com/zeroloss-scribestudio/whooo-app-downloads/releases/download/${GITHUB_REF_NAME}/WHOOO-0.1.13-14.apk","sha256":"${sha}","package_name":"com.scribestudio.noizynut.whooo"}
           EOF
       - name: Create release and upload assets
         uses: softprops/action-gh-release@v2
